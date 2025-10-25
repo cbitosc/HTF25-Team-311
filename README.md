@@ -66,3 +66,6 @@ In this Readme, you will find a guide on how to fork this Repository, add files 
 </details>
 
 ## Thanks for participating!
+
+
+this is gonna be so funn bro, like seriousllyyyyy
